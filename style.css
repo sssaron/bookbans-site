@@ -1,0 +1,275 @@
+html {
+  height: 100%;
+  width: 100%;
+  font-family: 'Raleway', sans-serif;
+  scroll-behavior: smooth;
+}
+
+body {
+  padding: 0;
+  margin: 0;
+  font-size: 14pt;
+  background: white;
+}
+
+h2 {
+  font-size: 36pt;
+}
+
+p {
+  line-height: 25px;
+}
+
+a {
+  text-decoration: none;
+  color:black;
+}
+
+/* NAV BAR */
+
+.nav {
+  list-style-type: none;
+  top: 0;
+  left: 0;
+  margin: 0;
+  padding: 10px;
+  height: 80px;
+}
+
+.nav li {
+  color: white ;
+  font-size: 20px;
+  padding: 15px 20px;
+  display: inline-flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.nav li a:hover {
+  color: #a09898;
+  cursor: pointer;
+}
+
+.nav-logo {
+  display: block;
+  float: left;
+  /* Uncomment the line below to put the company name at the same height as the rest of the page links! */
+  /* margin-top: 30px; */
+}
+
+.nav-links {
+ text-align: center; 
+  margin-top: 30px;
+}
+
+/* 1. HOME SECTION */
+
+h1 {
+  text-align: center;
+  color: white;
+  font-size: 60pt;
+  margin-top: 10%;
+}
+
+.home-img {
+  position: absolute;
+  top: 0;
+  left: 0;
+  z-index: -1;
+  margin: 0;
+  padding: 0;
+  width: 100%;
+}
+
+/* 2. MISSION SECTION */
+
+.section2 {
+  display: flexbox;
+  height: 80%;
+  padding: 5% 30% 10% 30%;
+}
+
+/* 3. STATS SECTION */
+
+.section3 {
+  display: block;
+  height: 80%;
+  padding: 5% 30% 10% 30%;
+}
+/* 4. SUPPORT SECTION */
+
+.section4 {
+  padding: 5% 30% 10% 30%;
+}
+
+.section4-text ul {
+  list-style: none;
+  padding: 0;
+  margin-top: 50px;
+}
+
+.section4-text ul li p:first-of-type {
+  font-weight: bold;
+  font-size: 16pt;
+}
+
+/* ABOUT SECTION */
+
+.section5 {
+  display: block;
+  margin: 0 10%;
+  padding-top: 5%;
+}
+
+.cards {
+  display: inline-flex;
+}
+
+.card {
+  margin: 25px;
+  
+}
+
+.cards-r {
+  display:flex;
+}
+
+.card-r p{
+  padding:15px;
+  opacity: 100%;
+  align-items:center;
+
+}
+.card-r h3{
+  padding:15px;
+}
+.card-r {
+  text-align: center;
+  margin: 15px;
+  width:50%;
+}
+
+
+/*iframes for stats and images*/
+.iframe-container{
+  height: 0;
+  margin-top: 150px;
+  padding-bottom: 100%;
+  width:600px;
+}
+.iframe-container h2{
+  position:relative;
+  left:-120px;
+}
+.iframe-container p{
+  position:relative;
+  width: 600px;
+  left:-120px;
+}
+.iframe-container iframe {
+  width: 100%;
+  height: 100%;
+  border: none;
+  transform: scale(1.5);
+  transform-origin: top left;
+  left:0;
+
+}
+
+.mission-img,.nums-img,.about-us,.resource-img{
+  width:2ch;
+  height:2ch;
+  
+}
+
+
+.iframe-lookerstu{
+  padding:15px;
+  position:absolute;
+  height: 0;
+  padding-bottom: 100%; 
+
+}  
+
+
+.iframe-lookerstu iframe{
+  width:900px;
+  height:571px;
+  display:block;
+  margin-left:-12ch;
+  overflow: hidden;
+}
+
+.htmltagcloud{
+  font-size: 100%;
+  width: 900px;	
+  font-family:'lucida grande','trebuchet ms',arial,helvetica,sans-serif;
+  background-color:#f3e2d3;
+  margin:10% 0 0 -26%;
+  border:2px dotted #ddd;
+  padding:2em; 
+
+  /******************************************
+  * END CUSTOMIZE
+  */
+
+  }
+.htmltagcloud{
+  line-height:2.4em;
+  word-spacing:normal;
+  letter-spacing:normal;
+  text-transform:none;
+  text-align:justify;
+  text-indent:0}
+
+.htmltagcloud a:link{
+  text-decoration:none
+}
+.htmltagcloud a:visited{
+  text-decoration:none
+}
+.htmltagcloud a:hover{
+  color:white;
+  background-color:#05f
+}.htmltagcloud a:active{
+  color:white;
+  background-color:#03d}
+.wrd{
+  padding:0;position:relative
+}
+.wrd a{
+  text-decoration:none
+}
+.tagcloud0{
+  font-size:1.0em;
+  color:#ACC1F3;
+  z-index:10
+}
+.tagcloud0 a{
+  color:#ACC1F3
+}
+.tagcloud1{font-size:1.4em;color:#ACC1F3;z-index:9}
+.tagcloud1 a{color:#ACC1F3}.tagcloud2{font-size:1.8em;color:#86A0DC;z-index:8}
+.tagcloud2 a{color:#86A0DC}
+.tagcloud3{font-size:2.2em;color:#86A0DC;z-index:7}.tagcloud3 a{color:#86A0DC}.tagcloud4{font-size:2.6em;color:#607EC5;z-index:6}.tagcloud4 a{color:#607EC5}.tagcloud5{font-size:3.0em;color:#607EC5;z-index:5}.tagcloud5 a{color:#607EC5}.tagcloud6{font-size:3.3em;color:#4C6DB9;z-index:4}.tagcloud6 a{color:#4C6DB9}.tagcloud7{font-size:3.6em;color:#395CAE;z-index:3}.tagcloud7 a{color:#395CAE}.tagcloud8{font-size:3.9em;color:#264CA2;z-index:2}.tagcloud8 a{color:#264CA2}.tagcloud9{font-size:4.2em;color:#133B97;z-index:1}.tagcloud9 a{color:#133B97}.tagcloud10{font-size:4.5em;color:#002A8B;z-index:0}.tagcloud10 a{color:#002A8B}.freq{font-size:10pt !important;color:#bbb}#credit{text-align:center;color:#333;margin-bottom:0.6em;font:0.7em 'lucida grande',trebuchet,'trebuchet ms',verdana,arial,helvetica,sans-serif}#credit a:link{color:#777;text-decoration:none}#credit a:visited{color:#777;text-decoration:none}#credit a:hover{color:white;background-color:#05f}#credit a:active{text-decoration:underline}
+
+
+/*.iframe-lookerstu iframe {
+  position: absolute;
+  float:right;
+  width: 600px;
+  height: 371px;
+  border: none;
+  left:60%;
+  top:-97.5%;
+
+
+}*/
+
+/*.iframe-wrapper{
+  position:relative;
+  height:371px;
+  width:100%;
+  overflow-y: clip;
+  top:40px;
+} */
